@@ -1,20 +1,20 @@
 {
-  "name": "mwparserfromhell",
-  "package": "mwparserfromhell",
-  "version": "1.0.0",
-  "title": "مكتبة mwparserfromhell — مكتبة mwparserfromhell للغة APL للغة APL",
-  "description": "مكتبة mwparserfromhell للغة APL. كلمات عربية للغة APL تلف حزمة mwparserfromhell.",
-  "entry": "mwparserfromhell_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mwparserfromhell"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mwparserfromhell"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mwparserfromhell"
+ "name": "mwparserfromhell",
+ "package": "mwparserfromhell",
+ "version": "1.0.0",
+ "title": "مكتبة mwparserfromhell للغة APL",
+ "description": "مكتبة mwparserfromhell للغة APL. كلمات عربية للغة APL تلف حزمة mwparserfromhell.",
+ "entry": "mwparserfromhell_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mwparserfromhell"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mwparserfromhell"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mwparserfromhell"
 }
