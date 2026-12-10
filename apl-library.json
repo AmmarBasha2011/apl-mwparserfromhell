@@ -3,7 +3,7 @@
  "package": "mwparserfromhell",
  "version": "1.0.0",
  "title": "مكتبة mwparserfromhell للغة APL",
- "description": "مكتبة mwparserfromhell للغة APL. كلمات عربية للغة APL تلف حزمة mwparserfromhell.",
+ "description": "تحليل شيفرة ويكي في MediaWiki بأسماء عربية: المحلّل وبناء الشجرة.",
  "entry": "mwparserfromhell_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
